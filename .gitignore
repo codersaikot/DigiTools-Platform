@@ -1,0 +1,51 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment files
+.env
+.env.*
+
+# Local development files
+.vscode/
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependency directories
+.pnp/
+.pnp.js
+
+# Optional cache directories
+**/.cache/
+
+# Editor files
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Static website generated files
+public/build/
+
+# Miscellaneous
+*.log
+
+# Lockfile conventions (keep package-lock.json tracked for npm)
+# Ignore other package manager lockfiles if unused
+pnpm-lock.yaml
+yarn.lock
+
+# Vite local env
+.vite/
+
+# Debug and profiling
+debug.log
+coverage/

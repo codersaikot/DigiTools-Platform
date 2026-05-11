@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Resume Builder Pro",
+    "description": "Craft recruiter-ready resumes with expert templates, AI guidance, and polished export options.",
+    "price": 29,
+    "period": "monthly",
+    "tag": "Best Seller",
+    "tagType": "success",
+    "features": ["120+ premium templates", "ATS-friendly formatting", "PDF and doc export"],
+    "icon": "resume"
+  },
+  {
+    "id": 2,
+    "name": "AI Design Toolkit",
+    "description": "Build high-converting creative assets faster with mockups, prompts, and layout systems.",
+    "price": 49,
+    "period": "monthly",
+    "tag": "Popular",
+    "tagType": "primary",
+    "features": ["Smart prompt library", "Brand kit generator", "Editable design packs"],
+    "icon": "design"
+  },
+  {
+    "id": 3,
+    "name": "SEO Booster",
+    "description": "Unlock keyword opportunities, audit landing pages, and grow traffic with guided workflows.",
+    "price": 35,
+    "period": "monthly",
+    "tag": "Growth",
+    "tagType": "warning",
+    "features": ["Keyword clustering", "On-page recommendations", "Weekly ranking snapshots"],
+    "icon": "seo"
+  },
+  {
+    "id": 4,
+    "name": "Dev Portfolio Kit",
+    "description": "Launch a premium developer portfolio with polished sections, case studies, and deployment notes.",
+    "price": 39,
+    "period": "one-time",
+    "tag": "New",
+    "tagType": "accent",
+    "features": ["Responsive page blocks", "Project storytelling templates", "Deployment checklist"],
+    "icon": "portfolio"
+  },
+  {
+    "id": 5,
+    "name": "Social Media Scheduler",
+    "description": "Plan campaigns, draft captions, and keep cross-platform content flowing from one dashboard.",
+    "price": 25,
+    "period": "monthly",
+    "tag": "Trending",
+    "tagType": "secondary",
+    "features": ["Multi-channel planner", "Caption variations", "Performance-ready calendar"],
+    "icon": "social"
+  },
+  {
+    "id": 6,
+    "name": "UI Wireframe Pack",
+    "description": "Speed up product design with wireframe sets, user flows, and interaction-ready layout kits.",
+    "price": 19,
+    "period": "one-time",
+    "tag": "Starter",
+    "tagType": "info",
+    "features": ["250+ wireframe blocks", "Mobile and desktop sets", "Low-fidelity flow boards"],
+    "icon": "wireframe"
+  },
+  {
+    "id": 7,
+    "name": "ATS Resume Analyzer",
+    "description": "Scan resumes against job descriptions and improve keyword match before every application.",
+    "price": 22,
+    "period": "monthly",
+    "tag": "Smart AI",
+    "tagType": "error",
+    "features": ["Job match scoring", "Missing keyword alerts", "Section-by-section feedback"],
+    "icon": "analyzer"
+  },
+  {
+    "id": 8,
+    "name": "AI Content Generator",
+    "description": "Generate blogs, landing page copy, and launch emails using reusable high-performing prompts.",
+    "price": 55,
+    "period": "monthly",
+    "tag": "Premium",
+    "tagType": "success",
+    "features": ["Long-form content engine", "Campaign prompt packs", "Tone presets by audience"],
+    "icon": "content"
+  }
+]
